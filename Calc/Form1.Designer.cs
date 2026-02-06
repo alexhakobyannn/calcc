@@ -48,10 +48,10 @@
             btOne = new Button();
             button18 = new Button();
             button19 = new Button();
-            button20 = new Button();
-            button21 = new Button();
+            btPlus = new Button();
+            btRevers = new Button();
             button22 = new Button();
-            button23 = new Button();
+            btDecimalSeparator = new Button();
             button24 = new Button();
             SuspendLayout();
             // 
@@ -106,6 +106,7 @@
             button4.TabIndex = 4;
             button4.Text = "←";
             button4.UseVisualStyleBackColor = true;
+            button4.Click += btRemove_Click;
             // 
             // button5
             // 
@@ -146,6 +147,7 @@
             button8.TabIndex = 4;
             button8.Text = "÷";
             button8.UseVisualStyleBackColor = true;
+            button8.Click += btPlus_Click;
             // 
             // button9
             // 
@@ -189,6 +191,7 @@
             button12.TabIndex = 4;
             button12.Text = "x";
             button12.UseVisualStyleBackColor = true;
+            button12.Click += btPlus_Click;
             // 
             // button13
             // 
@@ -232,6 +235,7 @@
             button16.TabIndex = 4;
             button16.Text = "-";
             button16.UseVisualStyleBackColor = true;
+            button16.Click += btPlus_Click;
             // 
             // btOne
             // 
@@ -266,25 +270,27 @@
             button19.UseVisualStyleBackColor = true;
             button19.Click += btOne_Click;
             // 
-            // button20
+            // btPlus
             // 
-            button20.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
-            button20.Location = new Point(258, 309);
-            button20.Name = "button20";
-            button20.Size = new Size(77, 52);
-            button20.TabIndex = 4;
-            button20.Text = "+";
-            button20.UseVisualStyleBackColor = true;
+            btPlus.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
+            btPlus.Location = new Point(258, 309);
+            btPlus.Name = "btPlus";
+            btPlus.Size = new Size(77, 52);
+            btPlus.TabIndex = 4;
+            btPlus.Text = "+";
+            btPlus.UseVisualStyleBackColor = true;
+            btPlus.Click += btPlus_Click;
             // 
-            // button21
+            // btRevers
             // 
-            button21.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
-            button21.Location = new Point(9, 367);
-            button21.Name = "button21";
-            button21.Size = new Size(77, 52);
-            button21.TabIndex = 1;
-            button21.Text = "±";
-            button21.UseVisualStyleBackColor = true;
+            btRevers.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
+            btRevers.Location = new Point(9, 367);
+            btRevers.Name = "btRevers";
+            btRevers.Size = new Size(77, 52);
+            btRevers.TabIndex = 1;
+            btRevers.Text = "±";
+            btRevers.UseVisualStyleBackColor = true;
+            btRevers.Click += btRevers_Click;
             // 
             // button22
             // 
@@ -297,15 +303,16 @@
             button22.UseVisualStyleBackColor = true;
             button22.Click += btOne_Click;
             // 
-            // button23
+            // btDecimalSeparator
             // 
-            button23.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
-            button23.Location = new Point(175, 367);
-            button23.Name = "button23";
-            button23.Size = new Size(77, 52);
-            button23.TabIndex = 3;
-            button23.Text = ".";
-            button23.UseVisualStyleBackColor = true;
+            btDecimalSeparator.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold);
+            btDecimalSeparator.Location = new Point(175, 367);
+            btDecimalSeparator.Name = "btDecimalSeparator";
+            btDecimalSeparator.Size = new Size(77, 52);
+            btDecimalSeparator.TabIndex = 3;
+            btDecimalSeparator.Text = ".";
+            btDecimalSeparator.UseVisualStyleBackColor = true;
+            btDecimalSeparator.Click += btDecimalSeparator_Click;
             // 
             // button24
             // 
@@ -316,6 +323,7 @@
             button24.TabIndex = 4;
             button24.Text = "=";
             button24.UseVisualStyleBackColor = true;
+            button24.Click += btResult;
             // 
             // Form1
             // 
@@ -325,8 +333,8 @@
             BackColor = SystemColors.Control;
             ClientSize = new Size(347, 428);
             Controls.Add(button24);
-            Controls.Add(button23);
-            Controls.Add(button20);
+            Controls.Add(btDecimalSeparator);
+            Controls.Add(btPlus);
             Controls.Add(button19);
             Controls.Add(button16);
             Controls.Add(button15);
@@ -337,7 +345,7 @@
             Controls.Add(button8);
             Controls.Add(button14);
             Controls.Add(button7);
-            Controls.Add(button21);
+            Controls.Add(btRevers);
             Controls.Add(button10);
             Controls.Add(btOne);
             Controls.Add(button4);
@@ -380,10 +388,10 @@
         private Button btOne;
         private Button button18;
         private Button button19;
-        private Button button20;
-        private Button button21;
+        private Button btPlus;
+        private Button btRevers;
         private Button button22;
-        private Button button23;
+        private Button btDecimalSeparator;
         private Button button24;
     }
 }
