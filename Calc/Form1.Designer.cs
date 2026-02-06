@@ -156,6 +156,7 @@
             button9.TabIndex = 1;
             button9.Text = "7";
             button9.UseVisualStyleBackColor = true;
+            button9.Click += btOne_Click;
             // 
             // button10
             // 
@@ -166,6 +167,7 @@
             button10.TabIndex = 2;
             button10.Text = "8";
             button10.UseVisualStyleBackColor = true;
+            button10.Click += btOne_Click;
             // 
             // button11
             // 
@@ -176,6 +178,7 @@
             button11.TabIndex = 3;
             button11.Text = "9";
             button11.UseVisualStyleBackColor = true;
+            button11.Click += btOne_Click;
             // 
             // button12
             // 
@@ -196,6 +199,7 @@
             button13.TabIndex = 1;
             button13.Text = "4";
             button13.UseVisualStyleBackColor = true;
+            button13.Click += btOne_Click;
             // 
             // button14
             // 
@@ -206,6 +210,7 @@
             button14.TabIndex = 2;
             button14.Text = "5";
             button14.UseVisualStyleBackColor = true;
+            button14.Click += btOne_Click;
             // 
             // button15
             // 
@@ -216,6 +221,7 @@
             button15.TabIndex = 3;
             button15.Text = "6";
             button15.UseVisualStyleBackColor = true;
+            button15.Click += btOne_Click;
             // 
             // button16
             // 
@@ -247,6 +253,7 @@
             button18.TabIndex = 2;
             button18.Text = "2";
             button18.UseVisualStyleBackColor = true;
+            button18.Click += btOne_Click;
             // 
             // button19
             // 
@@ -257,6 +264,7 @@
             button19.TabIndex = 3;
             button19.Text = "3";
             button19.UseVisualStyleBackColor = true;
+            button19.Click += btOne_Click;
             // 
             // button20
             // 
@@ -287,6 +295,7 @@
             button22.TabIndex = 2;
             button22.Text = "0";
             button22.UseVisualStyleBackColor = true;
+            button22.Click += btOne_Click;
             // 
             // button23
             // 
@@ -344,6 +353,7 @@
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
+            Click += btOne_Click;
             ResumeLayout(false);
             PerformLayout();
         }

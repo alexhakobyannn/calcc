@@ -14,13 +14,11 @@ namespace Calc
 
         private void btOne_Click(object sender, EventArgs e)
         {
+            var bt = sender as Button;
             if (txDisplay.Text == "0")
                 txDisplay.Text = "";
 
-            if (txDisplay.Text.Length > 7)
-                return;
-
-            txDisplay.Text += btOne.Text;
+            txDisplay.Text += bt?.Text;
         }
 
         private void button6_Click(object sender, EventArgs e)
